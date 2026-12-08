@@ -1,7 +1,7 @@
 {
-  "version": "1.37.0",
-  "pck_url": "https://github.com/Eldoreth/maranza_game_launcher/releases/download/v1.37.0/maranza_game.pck",
-  "changelog": "v1.37.0 - Release v1.37.0: full combat/UI/AI bugfix & balance pass, Powers Compendium, overhauled animations, new Boss/Guardia GLBs, and -76 MB .pck d\nv1.36.0 - Overhaul animations & 3D assets (Phases A–C): add Player upper-body ranged/throw SkeletonModifier3D & hit/die clips, fix all enemy track map\nv1.34.0 - Fix Sprint 4 StunExplosionVFX circular shader, MaranzaLauncher file-lock & semver safety, 21-suite CI release gate, GameConfigurator & weapo",
+  "version": "1.38.0",
+  "pck_url": "https://github.com/Eldoreth/maranza_game_launcher/releases/download/v1.38.0/maranza_game.pck",
+  "changelog": "v1.38.0 - Release v1.38.0: 4-act 16-stage campaign, Bar Hub, 2.5D MK fights, 3D weapons & Manga VFX, 5 difficulties & 60+ FPS hordes.\nv1.37.0 - End-game horde combat performance overhaul (6.0 FPS / 167 ms -> 65–83+ FPS / 12.7–15.3 ms with 115+ skinned 3D enemies, maxed multi-shot bou\nv1.36.0 - Implement 5-tier pre-game Difficulty selection (1. Pischello (Very Easy) through 5. A Cazzo Duro (Very Hard), default 3. Maranza (Normal)) a",
   "engine_version": "4.7.0",
-  "exe_url": "https://github.com/Eldoreth/maranza_game_launcher/releases/download/v1.37.0/maranza_game.exe"
+  "exe_url": "https://github.com/Eldoreth/maranza_game_launcher/releases/download/v1.38.0/maranza_game.exe"
 }
