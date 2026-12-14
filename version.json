@@ -1,7 +1,7 @@
 {
-  "version": "1.38.0",
-  "pck_url": "https://github.com/Eldoreth/maranza_game_launcher/releases/download/v1.38.0/maranza_game.pck",
-  "changelog": "v1.38.0 - Release v1.38.0: 4-act 16-stage campaign, Bar Hub, 2.5D MK fights, 3D weapons & Manga VFX, 5 difficulties & 60+ FPS hordes.\nv1.37.0 - End-game horde combat performance overhaul (6.0 FPS / 167 ms -> 65–83+ FPS / 12.7–15.3 ms with 115+ skinned 3D enemies, maxed multi-shot bou\nv1.36.0 - Implement 5-tier pre-game Difficulty selection (1. Pischello (Very Easy) through 5. A Cazzo Duro (Very Hard), default 3. Maranza (Normal)) a",
+  "version": "1.39.0",
+  "pck_url": "https://github.com/Eldoreth/maranza_game_launcher/releases/download/v1.39.0/maranza_game.pck",
+  "changelog": "v1.39.0 - Release v1.39.0: Destructible cities & vehicles, 4-stage arsenal evolution, ARPG bosses & events, starter draft & transit/parkour polish.\nv1.38.0 - Fix Surface Tram & Underground Metro seamless walk-in/walk-out (zero [E], DoorThresholdBridge Layer-5 platform-to-train bridge), Metro entra\nv1.37.0 - Fix Valentino #46 & Wave E1 Special Encounter Petardo/AoE explosion immunity and missing minion healthbars: widen all 5 2D spatial-hash meth",
   "engine_version": "4.7.0",
-  "exe_url": "https://github.com/Eldoreth/maranza_game_launcher/releases/download/v1.38.0/maranza_game.exe"
+  "exe_url": "https://github.com/Eldoreth/maranza_game_launcher/releases/download/v1.39.0/maranza_game.exe"
 }
