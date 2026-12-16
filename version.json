@@ -1,7 +1,7 @@
 {
-  "version": "1.39.0",
-  "pck_url": "https://github.com/Eldoreth/maranza_game_launcher/releases/download/v1.39.0/maranza_game.pck",
-  "changelog": "v1.39.0 - Release v1.39.0: Destructible cities & vehicles, 4-stage arsenal evolution, ARPG bosses & events, starter draft & transit/parkour polish.\nv1.38.0 - Fix Surface Tram & Underground Metro seamless walk-in/walk-out (zero [E], DoorThresholdBridge Layer-5 platform-to-train bridge), Metro entra\nv1.37.0 - Fix Valentino #46 & Wave E1 Special Encounter Petardo/AoE explosion immunity and missing minion healthbars: widen all 5 2D spatial-hash meth",
+  "version": "1.40.0",
+  "pck_url": "https://github.com/Eldoreth/maranza_game_launcher/releases/download/v1.40.0/maranza_game.pck",
+  "changelog": "v1.40.0 - Release v1.40.0: Edge-to-edge rooftop parkour, localized facade & Option D craters, dual-track trams, 4-quadrant Metro & Stage I-IV rebalanc\nv1.39.0 - Upgrade SPACE rooftop jumping to 3-phase edge-to-edge State.ROOF_LEAP (trigger from anywhere up to 14.5m inside Building A with analytical r\nv1.38.0 - Implement monotonic non-decaying Wanted (Infamia) stars ★1->★5 with ★5 Blindato Celere showdown full reset (★5->★0, 12s cooldown), localized",
   "engine_version": "4.7.0",
-  "exe_url": "https://github.com/Eldoreth/maranza_game_launcher/releases/download/v1.39.0/maranza_game.exe"
+  "exe_url": "https://github.com/Eldoreth/maranza_game_launcher/releases/download/v1.40.0/maranza_game.exe"
 }
