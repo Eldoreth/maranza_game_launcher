@@ -1,7 +1,7 @@
 {
-  "version": "1.40.0",
-  "pck_url": "https://github.com/Eldoreth/maranza_game_launcher/releases/download/v1.40.0/maranza_game.pck",
-  "changelog": "v1.40.0 - Release v1.40.0: Edge-to-edge rooftop parkour, localized facade & Option D craters, dual-track trams, 4-quadrant Metro & Stage I-IV rebalanc\nv1.39.0 - Upgrade SPACE rooftop jumping to 3-phase edge-to-edge State.ROOF_LEAP (trigger from anywhere up to 14.5m inside Building A with analytical r\nv1.38.0 - Implement monotonic non-decaying Wanted (Infamia) stars ★1->★5 with ★5 Blindato Celere showdown full reset (★5->★0, 12s cooldown), localized",
+  "version": "1.41.0",
+  "pck_url": "https://github.com/Eldoreth/maranza_game_launcher/releases/download/v1.41.0/maranza_game.pck",
+  "changelog": "v1.41.0 - Release v1.41.0: Catena 3D whip & Cyclone-Slam secondary, Roma mob fixes, Onda d'Urto & vehicle craters, click-ladders & destructible Celere\nv1.40.0 - Fix Roma horizontal-walking mobs by clamping hit-flinch pitch/roll (±0.26 rad), moving _model.rotation.x/.z spring-back decay above all stun\nv1.39.0 - Fix Catena active 3D travelling whip-wave lash/vortex physics & live chain-tracking Manga slash ribbons (FlexibleWeapon.gd, MeleeSlashVFXDir",
   "engine_version": "4.7.0",
-  "exe_url": "https://github.com/Eldoreth/maranza_game_launcher/releases/download/v1.40.0/maranza_game.exe"
+  "exe_url": "https://github.com/Eldoreth/maranza_game_launcher/releases/download/v1.41.0/maranza_game.exe"
 }
