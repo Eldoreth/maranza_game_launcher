@@ -1,7 +1,7 @@
 {
-  "version": "1.41.0",
-  "pck_url": "https://github.com/Eldoreth/maranza_game_launcher/releases/download/v1.41.0/maranza_game.pck",
-  "changelog": "v1.41.0 - Release v1.41.0: Catena 3D whip & Cyclone-Slam secondary, Roma mob fixes, Onda d'Urto & vehicle craters, click-ladders & destructible Celere\nv1.40.0 - Fix Roma horizontal-walking mobs by clamping hit-flinch pitch/roll (±0.26 rad), moving _model.rotation.x/.z spring-back decay above all stun\nv1.39.0 - Fix Catena active 3D travelling whip-wave lash/vortex physics & live chain-tracking Manga slash ribbons (FlexibleWeapon.gd, MeleeSlashVFXDir",
+  "version": "1.42.0",
+  "pck_url": "https://github.com/Eldoreth/maranza_game_launcher/releases/download/v1.42.0/maranza_game.pck",
+  "changelog": "v1.42.0 - Release v1.42.0: Universal macOS (Apple Silicon + Intel) & Windows dual-channel itch.io builds + Retina fullscreen support.\nv1.41.0 - Add Universal macOS (arm64 + x86_64) export preset with ad-hoc Mach-O code signing, Retina HiDPI support, ETC2/ASTC Apple Silicon VRAM textu\nv1.40.0 - Release v1.41.0: Catena 3D whip & Cyclone-Slam secondary, Roma mob fixes, Onda d'Urto & vehicle craters, click-ladders & destructible Celere",
   "engine_version": "4.7.0",
-  "exe_url": "https://github.com/Eldoreth/maranza_game_launcher/releases/download/v1.41.0/maranza_game.exe"
+  "exe_url": "https://github.com/Eldoreth/maranza_game_launcher/releases/download/v1.42.0/maranza_game.exe"
 }
